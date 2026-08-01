@@ -1,0 +1,21 @@
+ Settings  Status   Config   Usage   Stats                                                                                                                                 Session
+
+ Total cost:            $1.71
+ Total duration (API):  5m 29s
+ Total duration (wall): 9m 52s
+ Total code changes:    42 lines added, 14 lines removed
+ Usage by model:
+     claude-haiku-4-5:  1.9k input, 46 output, 0 cache read, 0 cache write ($0.0021)
+      claude-sonnet-5:  652 input, 26.9k output, 2.3m cache read, 100.9k cache write ($1.70)                                                                                                                                                               Current session
+ █████████████▌                                     27% used
+ Resets 2:29am (Asia/Tokyo)
+
+ Current week (all models)                                  █████                                              10% used                          Resets Aug 7 at 4:59am (Asia/Tokyo)
+ +50% weekly limits promo through Aug 19 · clau.de/cc-50-promo                
+ What's contributing to your limits usage?
+ Approximate, based on local sessions on this machine — does not include other devices or claude.ai
+                                                                                       Last 24h · these are independent characteristics of your usage, not a breakdown
+
+   Nothing over 10% in this period — try the other window.
+
+   d to day · w to week

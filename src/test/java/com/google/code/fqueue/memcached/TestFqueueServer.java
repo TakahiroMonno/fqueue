@@ -33,7 +33,7 @@ import net.rubyeye.xmemcached.utils.AddrUtil;
 
 import org.apache.commons.logging.Log;
 import org.apache.commons.logging.LogFactory;
-import org.apache.log4j.PropertyConfigurator;
+import org.apache.logging.log4j.core.config.Configurator;
 
 import com.google.code.fqueue.util.Config;
 import com.google.code.yanf4j.core.impl.StandardSocketOption;
@@ -48,7 +48,7 @@ public class TestFqueueServer extends TestCase {
     private static MemcachedClient client;
     private static String keyName = "key_abc";
     static {
-        PropertyConfigurator.configure("config/log4j.properties");
+        Configurator.initialize(null, "config/log4j2.xml");
 
     }
 

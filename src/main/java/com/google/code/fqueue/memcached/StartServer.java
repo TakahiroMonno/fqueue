@@ -17,7 +17,7 @@ package com.google.code.fqueue.memcached;
 
 import org.apache.commons.logging.Log;
 import org.apache.commons.logging.LogFactory;
-import org.apache.log4j.PropertyConfigurator;
+import org.apache.logging.log4j.core.config.Configurator;
 
 import com.google.code.fqueue.util.Config;
 
@@ -29,14 +29,13 @@ import com.google.code.fqueue.util.Config;
 public class StartServer {
 	private static final Log log = LogFactory.getLog(StartServer.class);
 	static {
-		PropertyConfigurator.configure("config/log4j.properties");
+		Configurator.initialize(null, "config/log4j2.xml");
 	}
 
 	/**
 	 * @param args
 	 */
 	public static void main(String[] args) {
-		PropertyConfigurator.configureAndWatch("config/log4j.properties", 5000);
 		StartNewQueue.newQueueInstance(Integer.parseInt(Config.getSetting("port")));
 		log.info("running at port " + Config.getSetting("port"));
 	}
